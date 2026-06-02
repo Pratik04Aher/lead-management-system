@@ -47,45 +47,58 @@ function Login() {
 
   return (
 
-    <div>
+  <div className="container mt-5">
 
-      <h1>Login Page</h1>
+    <div className="row justify-content-center">
 
-      <form onSubmit={handleLogin}>
+      <div className="col-md-4">
 
-        <input
-          type="email"
-          placeholder="Enter email"
-          value={email}
-          onChange={(e) =>
-            setEmail(e.target.value)
-          }
-        />
+        <div className="card p-4 shadow">
 
-        <br />
-        <br />
+          <h2 className="text-center mb-4">
+            Login
+          </h2>
 
-        <input
-          type="password"
-          placeholder="Enter password"
-          value={password}
-          onChange={(e) =>
-            setPassword(e.target.value)
-          }
-        />
+          <form onSubmit={handleLogin}>
 
-        <br />
-        <br />
+            <input
+              type="email"
+              className="form-control mb-3"
+              placeholder="Enter Email"
+              value={email}
+              onChange={(e) =>
+                setEmail(e.target.value)
+              }
+            />
 
-        <button type="submit">
-          Login
-        </button>
+            <input
+              type="password"
+              className="form-control mb-3"
+              placeholder="Enter Password"
+              value={password}
+              onChange={(e) =>
+                setPassword(e.target.value)
+              }
+            />
 
-      </form>
+            <button
+              className="btn btn-primary w-100"
+              type="submit"
+            >
+              Login
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
 
     </div>
 
-  );
+  </div>
+
+);
 
 }
 

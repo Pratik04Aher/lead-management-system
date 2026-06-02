@@ -4,24 +4,33 @@ function Dashboard() {
 
   return (
 
-    <div>
+  <div className="container mt-5">
 
-      <h1>Dashboard</h1>
+    <h1 className="mb-4">
+      Dashboard
+    </h1>
 
-      <Link to="/leads">
+    <div className="d-flex gap-3">
+
+      <Link
+        className="btn btn-primary"
+        to="/leads"
+      >
         View Leads
       </Link>
 
-      <br />
-      <br />
-
-      <Link to="/create-lead">
+      <Link
+        className="btn btn-success"
+        to="/create-lead"
+      >
         Create Lead
       </Link>
 
     </div>
 
-  );
+  </div>
+
+);
 
 }
 

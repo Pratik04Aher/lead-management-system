@@ -61,86 +61,97 @@ function CreateLead() {
 
   return (
 
-    <div>
+  <div className="container mt-5">
 
-      <h1>Create Lead</h1>
+    <div className="row justify-content-center">
 
-      <form onSubmit={handleSubmit}>
+      <div className="col-md-6">
 
-        <input
-          type="text"
-          placeholder="Name"
-          value={name}
-          onChange={(e) =>
-            setName(e.target.value)
-          }
-        />
+        <div className="card p-4 shadow">
 
-        <br /><br />
+          <h2 className="mb-4 text-center">
+            Create Lead
+          </h2>
 
-        <input
-          type="email"
-          placeholder="Email"
-          value={email}
-          onChange={(e) =>
-            setEmail(e.target.value)
-          }
-        />
+          <form onSubmit={handleSubmit}>
 
-        <br /><br />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Name"
+              value={name}
+              onChange={(e) =>
+                setName(e.target.value)
+              }
+            />
 
-        <input
-          type="text"
-          placeholder="Phone"
-          value={phone}
-          onChange={(e) =>
-            setPhone(e.target.value)
-          }
-        />
+            <input
+              type="email"
+              className="form-control mb-3"
+              placeholder="Email"
+              value={email}
+              onChange={(e) =>
+                setEmail(e.target.value)
+              }
+            />
 
-        <br /><br />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Phone"
+              value={phone}
+              onChange={(e) =>
+                setPhone(e.target.value)
+              }
+            />
 
-        <input
-          type="text"
-          placeholder="Source"
-          value={source}
-          onChange={(e) =>
-            setSource(e.target.value)
-          }
-        />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Source"
+              value={source}
+              onChange={(e) =>
+                setSource(e.target.value)
+              }
+            />
 
-        <br /><br />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Status"
+              value={status}
+              onChange={(e) =>
+                setStatus(e.target.value)
+              }
+            />
 
-        <input
-          type="text"
-          placeholder="Status"
-          value={status}
-          onChange={(e) =>
-            setStatus(e.target.value)
-          }
-        />
+            <textarea
+              className="form-control mb-3"
+              placeholder="Notes"
+              value={notes}
+              onChange={(e) =>
+                setNotes(e.target.value)
+              }
+            />
 
-        <br /><br />
+            <button
+              className="btn btn-success w-100"
+              type="submit"
+            >
+              Create Lead
+            </button>
 
-        <textarea
-          placeholder="Notes"
-          value={notes}
-          onChange={(e) =>
-            setNotes(e.target.value)
-          }
-        />
+          </form>
 
-        <br /><br />
+        </div>
 
-        <button type="submit">
-          Create Lead
-        </button>
-
-      </form>
+      </div>
 
     </div>
 
-  );
+  </div>
+
+);
 
 }
 

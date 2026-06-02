@@ -42,47 +42,49 @@ function LeadList() {
 
   return (
 
-    <div>
+  <div className="container mt-5">
 
-      <h1>Lead List</h1>
+    <h2 className="mb-4">
+      Lead List
+    </h2>
 
-      <table border="1">
+    <table className="table table-bordered table-striped shadow">
 
-        <thead>
+      <thead className="table-dark">
 
-          <tr>
-            <th>Name</th>
-            <th>Email</th>
-            <th>Status</th>
-          </tr>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Status</th>
+        </tr>
 
-        </thead>
+      </thead>
 
-        <tbody>
+      <tbody>
 
-          {
-            leads.map((lead) => (
+        {
+          leads.map((lead) => (
 
-              <tr key={lead.id}>
+            <tr key={lead.id}>
 
-                <td>{lead.name}</td>
+              <td>{lead.name}</td>
 
-                <td>{lead.email}</td>
+              <td>{lead.email}</td>
 
-                <td>{lead.status}</td>
+              <td>{lead.status}</td>
 
-              </tr>
+            </tr>
 
-            ))
-          }
+          ))
+        }
 
-        </tbody>
+      </tbody>
 
-      </table>
+    </table>
 
-    </div>
+  </div>
 
-  );
+);
 
 }
 
